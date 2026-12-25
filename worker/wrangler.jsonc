@@ -16,7 +16,7 @@
     "bindings": [{ "name": "OFFICE_RELAY", "class_name": "OfficeRelay" }]
   },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["OfficeRelay"] }],
-  "observability": { "enabled": true, "head_sampling_rate": 1 },
+  "observability": { "enabled": true, "redact_query_string": true, "head_sampling_rate": 1 },
   // Set with `wrangler secret put PUBLISH_TOKEN`; never put its value in this file.
   "secrets": { "required": ["PUBLISH_TOKEN"] }
 }
